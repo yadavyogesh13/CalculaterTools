@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Main Pages -->
+  <url>
+    <loc>https://calculatertools.com/</loc>
+    <lastmod>2025-11-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://calculatertools.com/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://calculatertools.com/privacy</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://calculatertools.com/terms</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://calculatertools.com/contact</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Finance Calculators -->
+  <url><loc>https://calculatertools.com/calculators/sip</loc></url>
+  <url><loc>https://calculatertools.com/calculators/emi</loc></url>
+  <url><loc>https://calculatertools.com/calculators/compound-interest</loc></url>
+  <url><loc>https://calculatertools.com/calculators/simple-interest</loc></url>
+  <url><loc>https://calculatertools.com/calculators/retirement</loc></url>
+  <url><loc>https://calculatertools.com/calculators/income-tax</loc></url>
+  <url><loc>https://calculatertools.com/calculators/fd</loc></url>
+  <url><loc>https://calculatertools.com/calculators/rd</loc></url>
+  <url><loc>https://calculatertools.com/calculators/credit-card-payoff</loc></url>
+  <url><loc>https://calculatertools.com/calculators/roi</loc></url>
+  <url><loc>https://calculatertools.com/calculators/mutual-funds</loc></url>
+  <url><loc>https://calculatertools.com/calculators/mortgage</loc></url>
+  <url><loc>https://calculatertools.com/calculators/inflation</loc></url>
+  <url><loc>https://calculatertools.com/calculators/stock-profit</loc></url>
+  <url><loc>https://calculatertools.com/calculators/currency-converter</loc></url>
+
+  <!-- Health Calculators -->
+  <url><loc>https://calculatertools.com/calculators/bmi</loc></url>
+  <url><loc>https://calculatertools.com/calculators/bmr</loc></url>
+  <url><loc>https://calculatertools.com/calculators/calorie-intake</loc></url>
+  <url><loc>https://calculatertools.com/calculators/ideal-weight</loc></url>
+  <url><loc>https://calculatertools.com/calculators/body-fat</loc></url>
+  <url><loc>https://calculatertools.com/calculators/water-intake</loc></url>
+  <url><loc>https://calculatertools.com/calculators/heart-rate</loc></url>
+  <url><loc>https://calculatertools.com/calculators/pregnancy-due-date</loc></url>
+  <url><loc>https://calculatertools.com/calculators/blood-pressure</loc></url>
+  <url><loc>https://calculatertools.com/calculators/step-calorie</loc></url>
+
+  <!-- General Calculators -->
+  <url><loc>https://calculatertools.com/calculators/age</loc></url>
+  <url><loc>https://calculatertools.com/calculators/date-difference</loc></url>
+  <url><loc>https://calculatertools.com/calculators/time-zone</loc></url>
+  <url><loc>https://calculatertools.com/calculators/percentage</loc></url>
+  <url><loc>https://calculatertools.com/calculators/discount</loc></url>
+  <url><loc>https://calculatertools.com/calculators/unit-converter</loc></url>
+  <url><loc>https://calculatertools.com/calculators/gpa</loc></url>
+  <url><loc>https://calculatertools.com/calculators/tip</loc></url>
+  <url><loc>https://calculatertools.com/calculators/split-bill</loc></url>
+  <url><loc>https://calculatertools.com/calculators/fuel-cost</loc></url>
+
+  <!-- Business Calculators -->
+  <url><loc>https://calculatertools.com/calculators/profit-margin</loc></url>
+  <url><loc>https://calculatertools.com/calculators/break-even</loc></url>
+  <url><loc>https://calculatertools.com/calculators/gst</loc></url>
+  <url><loc>https://calculatertools.com/calculators/markup</loc></url>
+  <url><loc>https://calculatertools.com/calculators/freelancer-rate</loc></url>
+  <url><loc>https://calculatertools.com/calculators/business-roi</loc></url>
+  <url><loc>https://calculatertools.com/calculators/payroll</loc></url>
+  <url><loc>https://calculatertools.com/calculators/currency-exchange</loc></url>
+  <url><loc>https://calculatertools.com/calculators/interest-comparison</loc></url>
+  <url><loc>https://calculatertools.com/calculators/net-gross-income</loc></url>
+
+  <!-- Tech Calculators -->
+  <url><loc>https://calculatertools.com/calculators/binary-hex</loc></url>
+  <url><loc>https://calculatertools.com/calculators/bandwidth</loc></url>
+  <url><loc>https://calculatertools.com/calculators/ip-subnet</loc></url>
+  <url><loc>https://calculatertools.com/calculators/percentage-error</loc></url>
+  <url><loc>https://calculatertools.com/calculators/download-time</loc></url>
+  <url><loc>https://calculatertools.com/calculators/json-formatter</loc></url>
+  <url><loc>https://calculatertools.com/calculators/password-strength</loc></url>
+  <url><loc>https://calculatertools.com/calculators/base64</loc></url>
+  <url><loc>https://calculatertools.com/calculators/time-complexity</loc></url>
+  <url><loc>https://calculatertools.com/calculators/image-compression</loc></url>
+
+</urlset>
